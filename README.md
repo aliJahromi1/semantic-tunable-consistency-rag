@@ -216,9 +216,11 @@ Results aggregated across 3 seeds $\times$ 300 queries per write rate (1,800 liv
 ## Citation
 
 ```bibtex
-@article{semantic_tunable_consistency_rag_2026,
-  title   = {Semantic-Aware Tunable Consistency in Distributed NoSQL Databases for AI Workloads},
-  year    = {2026},
-  note    = {Prototype and experimental evaluation on Milvus 3.0.7}
+@misc{semantic_tunable_consistency_rag_2026,
+  title        = {Semantic-Aware Tunable Consistency in Distributed NoSQL Databases for AI Workloads},
+  year         = {2026},
+  howpublished = {\url{https://github.com/aliJahromi1/semantic-tunable-consistency-rag}},
+  url          = {https://github.com/aliJahromi1/semantic-tunable-consistency-rag},
+  note         = {Open-source research prototype and experimental evaluation on Milvus 3.0.7}
 }
 ```

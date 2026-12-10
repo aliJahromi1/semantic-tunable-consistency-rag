@@ -1085,7 +1085,13 @@ def build_document() -> None:
         "freshness aborts while cutting mean retrieval latency by $52.1\\%$–$59.4\\%$ and P95 latency by over "
         "$91\\%$ relative to static `RuleOnly` control.",
     )
-
+    add_body_paragraph(
+        doc,
+        "**Artifact Availability:** The complete Phase 1 CRN simulator, live Milvus 3.0.7 prototype, "
+        "80-document enterprise corpus, benchmark datasets, and figure-reproduction scripts are publicly "
+        "available at https://github.com/aliJahromi1/semantic-tunable-consistency-rag.",
+        first_line_indent=False,
+    )
     # Section 2
     add_section_heading(doc, "2. System Model and Problem Formalization")
     add_subsection_heading(doc, "2.1 Distributed Vector-Enabled RAG Architecture")
