@@ -1,0 +1,11 @@
+# Phase 1 (CRN simulation & unit tests): Python standard library only
+
+# Phase 2: Live Milvus 3.0.7 prototype & neural embeddings (all-MiniLM-L6-v2)
+pymilvus==3.0.4
+sentence-transformers>=3.0.0
+
+# Paper figures (300 DPI PNG + vector PDF)
+matplotlib>=3.8.0
+
+# Editable Microsoft Word (.docx) manuscript generation
+python-docx>=1.1.0

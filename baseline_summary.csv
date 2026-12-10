@@ -1,0 +1,5 @@
+consistency,queries,avg_latency_ms,p95_latency_ms,p99_latency_ms,avg_residual_staleness_ms,p95_residual_staleness_ms,freshness_violations,freshness_violation_rate,avg_wait_time_ms
+Strong,1000,42.7093,62.7166,70.8559,0.0,0.0,0,0.0,32.179
+Bounded,1000,12.3606,22.7166,30.8559,30.3487,40.0,249,0.249,1.8303
+Session,1000,24.6681,36.3179,41.1029,18.528,40.5654,247,0.247,14.1378
+Eventually,1000,10.5303,13.0643,14.3295,32.179,52.7976,402,0.402,0.0

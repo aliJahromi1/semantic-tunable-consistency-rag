@@ -1,0 +1,23 @@
+{
+  "simulation_version": "0.2",
+  "database_target": "Milvus",
+  "milvus_server_version_target": "3.0.7",
+  "pymilvus_target": "3.0.4",
+  "queries_per_policy": 1000,
+  "seed": 42,
+  "update_intensity": 0.5,
+  "bounded_staleness_ms": 40.0,
+  "latency_slo_ms": 50.0,
+  "freshness_budgets_ms": {
+    "C0": 250.0,
+    "C1": 100.0,
+    "C2": 40.0,
+    "C3": 0.0
+  },
+  "reward_weights": {
+    "latency": 0.25,
+    "freshness": 0.30,
+    "quality": 0.45
+  },
+  "note": "Initial simulation assumptions only; not measured Milvus guarantees or empirical results."
+}

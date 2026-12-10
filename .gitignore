@@ -1,0 +1,58 @@
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual Environments ---
+.venv/
+.venv_milvus/
+venv/
+env/
+ENV/
+
+# --- SQLite & WAL Runtime Files ---
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# --- Docker / Milvus Local Volumes & Logs ---
+volumes/
+milvus_prototype/volumes/
+*.log
+*.pid
+
+# --- Local Model / HuggingFace Caches ---
+.cache/
+.huggingface/
+
+# --- Windows & Microsoft Office Temp Files ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Environment Secrets ---
+.env
+.env.local

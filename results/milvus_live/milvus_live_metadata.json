@@ -1,0 +1,24 @@
+{
+  "benchmark_type": "empirical_live_milvus",
+  "writer_isolation": "multiprocessing.Process (spawn)",
+  "milvus_server_version": "3.0.7",
+  "pymilvus_version": "3.0.4",
+  "python_version": "3.12.7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "uri": "http://127.0.0.1:19530",
+  "queries_per_policy": 300,
+  "write_rate_per_sec": 15.0,
+  "freshness_budgets_ms": {
+    "C0": 2000.0,
+    "C1": 1000.0,
+    "C2": 500.0,
+    "C3": 0.0
+  },
+  "latency_slo_ms": 15.0,
+  "alpha": 0.5,
+  "min_pulls_per_arm": 1,
+  "seed": 42,
+  "embedder": "DeterministicEmbedder(dim=32)",
+  "server_user_yaml_graceful_time_ms": 500,
+  "timestamp_utc": "2026-12-10T14:00:45Z"
+}
